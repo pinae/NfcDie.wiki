@@ -1,3 +1,3 @@
 Welcome to the NfcDie wiki!
 
-[Data privacy]
+[[https://github.com/pinae/NfcDie/wiki/Data-privacy|Data privacy]]
