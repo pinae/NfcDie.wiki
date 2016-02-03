@@ -1,0 +1,1 @@
+NFC Die collects no personal data. It only collects random bytes and saves them to the SD-Card. No data is transmitted. Everything stays on your device.
